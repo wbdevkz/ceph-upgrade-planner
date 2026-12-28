@@ -1,5 +1,7 @@
 # Ceph upgrade planner · Python
 
+[Java 17–21 implementation](java/) · [Compare two recorded runs](https://wbdevkz.github.io/java-backend-lab/#Maintenance)
+
 A model of one operational decision in an OpenStack storage deployment. Which replica host can enter maintenance without losing two-domain availability? Built with Codex.
 
 ```sh
